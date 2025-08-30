@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Lato';
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px; /* Adiciona um respiro em casos da tela ser pequena */
+} 
+
+.post-card{
+    display: flex;
+    /* Ao declarar "display: flex", este elemento (.post-card) se torna "Flex Container", ou seja, por padrão todos seus filhos diretos (nesse caso, a <img> e a <div> se tornarão "Flex Items" e tentarão se alinhar em uma única linha */
+    align-items: center;
+    /* Alinha os filhos verticalmente no centro do container. */
+    gap: 20px;
+    /* Esse elemento é uma propriedade do Flexbox que cria um espaçamento consistente entre os itens filhos. É muito mais simples que usar margem em um dos filhos */
+    width: 100%;
+    /* Ocupa 100% da largura do pai, ou seja, o body */
+    max-width: 700px;
+    /* Mas não passa de 700px para não ficar muito largo em telas grandes */
+}
